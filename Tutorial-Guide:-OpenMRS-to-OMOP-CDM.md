@@ -1,7 +1,7 @@
 # ETL – Tutorial to Use Talend to Move Data from OpenMRS to OMOP CDM 
 *by Dr. Barry Levine*
 
-For the complete word document version with screenshots, please visit https://github.com/sikder-sab/OPENMRS_OMOP_PROJECT/blob/main/Documentation/SetupOmopDocument.docx
+For the complete word document version with screenshots, please visit: https://github.com/sikder-sab/OPENMRS_OMOP_PROJECT/blob/main/Documentation/SetupOmopDocument.docx
 
 Overview:
 1.	Create the openmrs database	3
