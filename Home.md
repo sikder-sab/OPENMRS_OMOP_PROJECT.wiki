@@ -1,0 +1,1 @@
+Welcome to the OpenMRS-OMOP project wiki by OPEN.
