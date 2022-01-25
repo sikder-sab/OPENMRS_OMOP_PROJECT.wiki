@@ -1,5 +1,5 @@
 # ETL – Tutorial to Use Talend to Move Data from OpenMRS to OMOP CDM 
-### by Dr. Barry Levine
+*by Dr. Barry Levine*
 
 1.	Create the openmrs database	3
 2.	Set up pgAdmin	3
